@@ -1,3 +1,14 @@
-body{background-color:#F8F5EF;color:#49382E;font-family:Georgia,sherif;}
-h1{color:#49382E;text-align:center;}
-h2{color:#8B7355;}
+body {
+    background-color: #F8F5EF;
+    color: #49382E;
+    font-family: Georgia, serif;
+}
+
+h1 {
+    color: #49382E;
+    text-align: center;
+}
+
+h2 {
+    color: #8B7355;
+}
